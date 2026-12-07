@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Grupo Pomiglio — Presentación</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#1a2a6c;--navy-d:#0a1029;--yellow:#FFC400;--gray:#D9D9DC}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:'Poppins',system-ui,sans-serif;background:var(--navy);color:#fff}
+img,video{max-width:100%}
+.an{font-family:'Anton',sans-serif;font-weight:400;text-transform:uppercase;line-height:1;margin:0}
+.wrap{max-width:1280px;margin:0 auto}
+header{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;padding:18px 48px}
+.logos{display:flex;align-items:center;gap:20px}
+.logos img{height:42px;width:auto}
+.logos .sep{width:1px;height:30px;background:#ffffff59}
+nav{display:flex;flex-wrap:wrap;gap:4px 28px;font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase}
+nav a{color:#fff;text-decoration:none;padding:12px 0}
+nav a.cta{color:var(--yellow)}
+.hero{background-image:linear-gradient(90deg,#1a2a6cF2 0%,#1a2a6cD9 38%,#1a2a6c40 70%,#1a2a6c00 100%),url(fachada.jpg);background-size:cover;background-position:70% center;min-height:520px;display:flex}
+.hero-in{padding:48px 48px 56px;display:flex;flex-direction:column;gap:24px;justify-content:center;max-width:640px}
+.chip{display:inline-block;border:1px solid var(--yellow);color:var(--yellow);border-radius:999px;padding:6px 14px;font-weight:600;font-size:11px;letter-spacing:.18em;text-transform:uppercase;align-self:flex-start}
+h1{font-size:clamp(52px,8vw,92px);color:var(--yellow);letter-spacing:-.01em}
+h1 span{color:#fff}
+.sub{font-size:clamp(24px,3vw,36px);letter-spacing:.02em}
+.lead{margin:0;max-width:460px;font-size:16px;line-height:1.6;color:#ffffffcc}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{border:0;border-radius:4px;padding:18px 32px;font-family:inherit;font-weight:700;font-size:13px;letter-spacing:.16em;text-transform:uppercase;cursor:pointer;min-height:48px;text-decoration:none;display:inline-flex;align-items:center}
+.btn.y{background:var(--yellow);color:var(--navy)}
+.btn.o{color:#fff;border:2px solid #ffffff66;background:transparent}
+.btn.n{background:var(--navy);color:#fff}
+.stats{background:var(--yellow);color:var(--navy);padding:22px 48px;display:flex;flex-wrap:wrap;gap:16px 56px;justify-content:space-between}
+.stats div{display:flex;align-items:baseline;gap:12px}
+.stats b{font-family:'Anton',sans-serif;font-weight:400;font-size:52px;line-height:1}
+.stats span{font-weight:600;font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+#resumen{background:var(--gray);color:var(--navy);padding:48px 48px 36px}
+.sec-head{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;align-items:flex-end}
+.sec-head h2{font-size:clamp(34px,5vw,56px)}
+.sec-head h2 em{font-style:normal;background:var(--navy);color:#fff;padding:0 14px}
+.tabs{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0 0}
+.tab{flex:1 1 280px;text-align:left;border:2px solid var(--navy);background:transparent;color:var(--navy);border-radius:4px;padding:16px 22px;font-family:inherit;cursor:pointer;display:flex;flex-direction:column;gap:4px;min-height:64px}
+.tab b{font-family:'Anton',sans-serif;font-weight:400;font-size:26px;text-transform:uppercase;letter-spacing:.02em}
+.tab span{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;opacity:.8}
+.tab.on{background:var(--navy);color:#fff}
+.tab.on b{color:var(--yellow)}
+#track{position:relative;margin-top:20px}
+.stage{position:sticky;top:96px;height:600px}
+.plate{position:absolute;left:0;top:0;right:0;bottom:44px;display:flex;align-items:center;justify-content:center;will-change:transform,opacity}
+.plate button{display:flex;flex-direction:column;width:100%;max-width:960px;padding:0;border:0;background:var(--navy);cursor:pointer;text-align:left;box-shadow:0 24px 60px #0a102959;color:#fff}
+.plate img{width:100%;display:block;aspect-ratio:16/9;object-fit:cover}
+.plate .cap{padding:14px 20px;display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:12px;letter-spacing:.16em;text-transform:uppercase}
+.plate .cap i{font-style:normal;color:var(--yellow)}
+.dots{position:absolute;left:0;right:0;bottom:12px;display:flex;justify-content:center;gap:6px}
+.dots span{height:6px;border-radius:3px;background:#1a2a6c55;width:10px;transition:width .25s,background .25s}
+.dots span.on{width:32px;background:var(--navy)}
+.hint{margin:14px 0 0;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;opacity:.7}
+#videos{padding:48px 48px 40px}
+#videos h2{font-size:clamp(34px,5vw,56px);margin-bottom:20px}
+#videos h2 span{color:var(--yellow)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px;margin-bottom:28px}
+.v video{width:100%;aspect-ratio:16/9;background:var(--navy-d);display:block}
+.v .an{font-size:26px;margin-top:10px}
+#contacto{background:var(--yellow);color:var(--navy);padding:40px 48px;display:flex;flex-wrap:wrap;gap:28px;justify-content:space-between;align-items:center}
+#contacto .big{font-size:48px}
+#contacto p{margin:8px 0 0;font-weight:600}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:24px;font-size:14px;line-height:1.6;color:#1c1c1b;flex:1 1 380px}
+.cols b{display:block;color:var(--navy);text-transform:uppercase;letter-spacing:.08em;margin-bottom:4px}
+footer{background:#060915;padding:18px 48px;display:flex;justify-content:space-between;align-items:center;font-size:12px;color:#ffffff99;flex-wrap:wrap;gap:10px}
+footer img{height:30px}
+#viewer{position:fixed;inset:0;z-index:50;background:#0a1029F2;display:none;flex-direction:column}
+#viewer.open{display:flex}
+#viewer .bar{display:flex;align-items:center;justify-content:space-between;padding:14px 24px;font-weight:600;font-size:13px;letter-spacing:.16em;text-transform:uppercase}
+#viewer .bar button{background:transparent;color:#fff;border:2px solid #ffffff66;border-radius:4px;padding:10px 20px;font:600 12px 'Poppins',sans-serif;letter-spacing:.16em;text-transform:uppercase;cursor:pointer;min-height:44px}
+#viewer .body{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;gap:12px;padding:0 16px 56px}
+#viewer .body img{flex:1;min-width:0;max-width:1100px;max-height:100%;object-fit:contain;display:block}
+.arr{flex:0 0 52px;height:52px;border-radius:50%;border:2px solid #ffffff66;background:transparent;color:#fff;font-size:22px;cursor:pointer}
+.arr.y{background:var(--yellow);color:var(--navy);border:0}
+@media (max-width:720px){
+  header,.stats,#resumen,#videos,#contacto,footer{padding-left:20px;padding-right:20px}
+  .hero-in{padding:32px 20px 40px}
+  .hero{background-position:62% center}
+  .plate .cap{padding:10px 12px;font-size:10px}
+  .arr{flex-basis:40px;height:40px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="logos"><img src="logo-pomiglio-blanco.png" alt="Grupo Pomiglio"><span class="sep"></span><img src="logo-hangcha-blanco.png" alt="Hangcha" style="height:32px"></div>
+  <nav><a href="#resumen">Presentación</a><a href="#videos">Videos</a><a href="#contacto" class="cta">Contacto</a></nav>
+</header>
+
+<section class="hero">
+  <div class="hero-in">
+    <span class="chip">Representante oficial Hangcha en Argentina</span>
+    <h1 class="an">La potencia <span>industrial</span></h1>
+    <div class="an sub">[que necesitás]</div>
+    <p class="lead">80 años moviendo la industria argentina, con planta propia en Argentina y Brasil.</p>
+    <div class="btns">
+      <button class="btn y" data-open="short">Ver presentación</button>
+      <a class="btn o" href="#videos">Ver casos de éxito</a>
+    </div>
+  </div>
+</section>
+
+<section class="stats">
+  <div><b>1945</b><span>Desde</span></div>
+  <div><b>+3.000</b><span>Máquinas entregadas</span></div>
+  <div><b>+600</b><span>En rental</span></div>
+  <div><b>2</b><span>Países</span></div>
+</section>
+
+<section id="resumen">
+  <div class="sec-head"><h2 class="an">La <em>presentación</em></h2></div>
+  <div class="tabs">
+    <button class="tab" type="button" data-set="short"><b>Presentación resumida</b><span>6 placas · 2 minutos</span></button>
+    <button class="tab" type="button" data-set="full"><b>Presentación completa</b><span>15 placas · todo el detalle</span></button>
+  </div>
+  <p class="hint" id="hint">Scrolleá para recorrer las placas</p>
+  <div id="track"><div class="stage" id="stage"></div></div>
+</section>
+
+<section id="videos">
+  <h2 class="an">Casos de <span>éxito</span></h2>
+  <div class="grid" id="casos"></div>
+  <h2 class="an">Video <span>institucional</span></h2>
+  <div class="grid" id="inst"></div>
+</section>
+
+<section id="contacto">
+  <div><div class="an big">Activemos</div><p>Tu empresa con la potencia industrial que necesitás.</p><p style="font-size:12px;letter-spacing:.16em;text-transform:uppercase">www.grupopomiglio.com</p></div>
+  <div class="cols">
+    <div><b>Argentina · Casa matriz</b>+54 9 3517 03-0468<br>Av. Gral. Manuel Savio 4960, Córdoba</div>
+    <div><b>Brasil · Filial</b>+55 19 99644 0255<br>Penteado, km 61, Hélvetia, Indaiatuba</div>
+  </div>
+</section>
+<footer><img src="logo-pomiglio-blanco.png" alt="Grupo Pomiglio"><span>Grupo Pomiglio · Hangcha</span></footer>
+</div>
+
+<div id="viewer" role="dialog" aria-label="Presentación de Grupo Pomiglio" aria-modal="true">
+  <div class="bar"><span id="counter"></span><button id="close" aria-label="Cerrar presentación">Cerrar</button></div>
+  <div class="body">
+    <button class="arr" id="prev" aria-label="Placa anterior">&#8592;</button>
+    <img id="vimg" alt="Placa de la presentación">
+    <button class="arr y" id="next" aria-label="Placa siguiente">&#8594;</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var N=15, pad=function(n){return (n<10?'0':'')+n};
+  var all=[]; for(var i=1;i<=N;i++) all.push('placa-'+pad(i)+'.jpg');
+  var titles=['Portada','80 años · Quiénes somos','Línea de tiempo','Nuestra esencia','Cifras que respaldan','Estructura 360°','Respaldo Hangcha Group','Planta propia','Servicio técnico','Rental','Sectores','Expansión','Nuestro diferencial','Nuestros clientes','Activemos'];
+  var SETS={short:[1,4,5,6,9,13],full:all.map(function(_,i){return i})};
+  var SEGS={short:460,full:300}, TOP=96;
+  var cur='short', plates=[], dots=[];
+  var stage=document.getElementById('stage'), track=document.getElementById('track'), tabs=document.querySelectorAll('.tab');
+  function list(){return SETS[cur]}
+  function build(){
+    stage.innerHTML=''; plates=[]; dots=[];
+    var l=list(), n=l.length, z=function(x){return (x<10?'0':'')+x};
+    l.forEach(function(k,j){
+      var p=document.createElement('div'); p.className='plate';
+      p.innerHTML='<button type="button" aria-label="'+titles[k]+'"><img src="'+all[k]+'" alt="" loading="'+(j<2?'eager':'lazy')+'"><span class="cap"><span><i>'+z(j+1)+'/'+z(n)+'</i> &nbsp;'+titles[k]+'</span><i>Ampliar</i></span></button>';
+      p.querySelector('button').addEventListener('click',function(){vopen(j)});
+      stage.appendChild(p); plates.push(p);
+    });
+    var dw=document.createElement('div'); dw.className='dots'; dw.setAttribute('aria-hidden','true');
+    l.forEach(function(){var s=document.createElement('span'); dw.appendChild(s); dots.push(s)});
+    stage.appendChild(dw);
+    size();
+  }
+  function size(){track.style.height=(SEGS[cur]*(list().length-1)+stage.offsetHeight)+'px'}
+  var raf=0;
+  function update(){
+    raf=0;
+    var last=list().length-1, SEG=SEGS[cur];
+    var raw=Math.max(0,Math.min(last,(TOP-track.getBoundingClientRect().top)/SEG));
+    var kk=Math.min(last-1,Math.floor(raw)), f=raw-kk;
+    var g=Math.max(0,Math.min(1,(f-.6)/.4)); g=g*g*(3-2*g);
+    var t=raw>=last?last:kk+g;
+    plates.forEach(function(p,k){
+      var d=t-k,o,y,sc;
+      if(d<=-1){o=0;y=70;sc=.9}
+      else if(d<0){var e=1+d;o=Math.min(1,e*2.2);y=(1-e)*70;sc=.9+.1*e}
+      else if(d<1){o=Math.max(0,1-d*1.5);y=-d*36;sc=1+d*.035}
+      else{o=0;y=-36;sc=1.035}
+      p.style.opacity=o.toFixed(3);
+      p.style.transform='translateY('+y.toFixed(1)+'px) scale('+sc.toFixed(4)+')';
+      p.style.zIndex=100-k;
+      p.style.pointerEvents=o>.6?'auto':'none';
+    });
+    dots.forEach(function(s,k){s.className=Math.abs(t-k)<.5?'on':''});
+  }
+  function on(){if(!raf)raf=requestAnimationFrame(update)}
+  window.addEventListener('scroll',on,{passive:true});
+  window.addEventListener('resize',function(){size();on()});
+  function choose(set){
+    cur=set;
+    for(var i=0;i<tabs.length;i++) tabs[i].className='tab'+(tabs[i].getAttribute('data-set')===set?' on':'');
+    build(); update();
+  }
+  function toTop(){document.getElementById('resumen').scrollIntoView({behavior:'auto'}); update()}
+  for(var i=0;i<tabs.length;i++) (function(t){t.addEventListener('click',function(){choose(t.getAttribute('data-set')); toTop()})})(tabs[i]);
+  document.querySelectorAll('[data-open]').forEach(function(b){b.addEventListener('click',function(){choose(b.getAttribute('data-open')); toTop()})});
+  choose('short');
+
+  var vw=document.getElementById('viewer'), vi=document.getElementById('vimg'), vpos=0;
+  function vshow(){vi.src=all[list()[vpos]]; document.getElementById('counter').textContent=(vpos+1)+' / '+list().length}
+  function vopen(j){vpos=j; vshow(); vw.classList.add('open'); document.body.style.overflow='hidden'; document.getElementById('close').focus()}
+  function vclose(){vw.classList.remove('open'); document.body.style.overflow=''}
+  function vgo(s){var n=list().length; vpos=(vpos+s+n)%n; vshow()}
+  document.getElementById('close').addEventListener('click',vclose);
+  document.getElementById('prev').addEventListener('click',function(){vgo(-1)});
+  document.getElementById('next').addEventListener('click',function(){vgo(1)});
+  document.addEventListener('keydown',function(e){
+    if(!vw.classList.contains('open'))return;
+    if(e.key==='Escape')vclose(); else if(e.key==='ArrowRight')vgo(1); else if(e.key==='ArrowLeft')vgo(-1);
+  });
+  var tx=null;
+  vw.addEventListener('touchstart',function(e){tx=e.touches[0].clientX},{passive:true});
+  vw.addEventListener('touchend',function(e){if(tx===null)return; var dx=e.changedTouches[0].clientX-tx; if(Math.abs(dx)>50)vgo(dx<0?1:-1); tx=null});
+
+  function v(el,src,poster,title){
+    var d=document.createElement('div'); d.className='v';
+    d.innerHTML='<video controls preload="metadata" playsinline poster="'+poster+'" src="'+src+'"></video><div class="an">'+title+'</div>';
+    el.appendChild(d);
+  }
+  var c=document.getElementById('casos'), n=document.getElementById('inst'), B='';
+  v(c,B+'caso-iscot.mp4',B+'caso-iscot.jpg','Iscot');
+  v(c,B+'caso-suramericana.mp4',B+'caso-suramericana.jpg','Suramericana');
+  v(c,B+'caso-pellacani.mp4',B+'caso-pellacani.jpg','Pellacani');
+  v(n,B+'institucional-es.mp4',B+'institucional-es.jpg','Español');
+  v(n,B+'institucional-en.mp4',B+'institucional-en.jpg','English');
+  document.addEventListener('play',function(e){
+    document.querySelectorAll('video').forEach(function(x){if(x!==e.target)x.pause()});
+  },true);
+
+})();
+</script>
+</body>
+</html>
