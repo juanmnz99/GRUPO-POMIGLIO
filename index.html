@@ -332,7 +332,12 @@ body{overflow-x:hidden;-webkit-tap-highlight-color:transparent}
   var casos=document.getElementById('casos'), inst=document.getElementById('inst');
   vid(casos,'caso-iscot.mp4','caso-iscot.jpg','Iscot');
   vid(casos,'caso-suramericana.mp4','caso-suramericana.jpg','Suramericana');
-  vid(casos,'caso-pellacani.mp4','caso-pellacani.jpg','Pellacani');
+  function buildCasos(){
+    casos.querySelectorAll('.pel').forEach(function(x){var v=x.querySelector('video'); if(v)v.pause(); x.remove()});
+    var sfx=(lang==='en')?'-en':'';
+    vid(casos,'caso-pellacani'+sfx+'.mp4','caso-pellacani'+sfx+'.jpg','Pellacani');
+    var last=casos.lastElementChild; last.classList.add('pel');
+  }
   function buildInst(){
     inst.querySelectorAll('video').forEach(function(x){x.pause()});
     inst.innerHTML='';
@@ -369,7 +374,7 @@ body{overflow-x:hidden;-webkit-tap-highlight-color:transparent}
     document.getElementById('prev').setAttribute('aria-label',tr('prev'));
     document.getElementById('next').setAttribute('aria-label',tr('next'));
     document.getElementById('viewer').setAttribute('aria-label',tr('doc'));
-    buildInst(); build(); update(); noteUpd();
+    buildInst(); buildCasos(); build(); update(); noteUpd();
     if(vw.classList.contains('open')) vshow();
   }
   document.querySelectorAll('.lang button').forEach(function(b){b.addEventListener('click',function(){
