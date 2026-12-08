@@ -2,7 +2,8 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1a2a6c">
 <meta name="robots" content="noindex, nofollow, noarchive">
 <title>Grupo Pomiglio — Presentación</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -27,7 +28,8 @@ nav a.cta{color:var(--yellow)}
 .hero-in{padding:48px 48px 56px;display:flex;flex-direction:column;gap:24px;justify-content:center;max-width:640px}
 .chip{display:inline-block;border:1px solid var(--yellow);color:var(--yellow);border-radius:999px;padding:6px 14px;font-weight:600;font-size:11px;letter-spacing:.18em;text-transform:uppercase;align-self:flex-start}
 h1{font-size:clamp(52px,8vw,92px);color:var(--yellow);letter-spacing:-.01em}
-h1 span{color:#fff}
+h1 span{color:inherit}
+h1 [data-t=h1b]{color:#fff}
 .sub{font-size:clamp(24px,3vw,36px);letter-spacing:.02em}
 .lead{margin:0;max-width:460px;font-size:16px;line-height:1.6;color:#ffffffcc}
 .btns{display:flex;flex-wrap:wrap;gap:12px}
@@ -50,8 +52,8 @@ h1 span{color:#fff}
 .tab.on{background:var(--navy);color:#fff}
 .tab.on b{color:var(--yellow)}
 #track{position:relative;margin-top:20px}
-.stage{position:sticky;top:96px;height:600px}
-.plate{position:absolute;left:0;top:0;right:0;bottom:44px;display:flex;align-items:center;justify-content:center;will-change:transform,opacity}
+.stage{position:sticky;top:96px;height:600px;-webkit-transform:translateZ(0)}
+.plate{position:absolute;left:0;top:0;right:0;bottom:36px;display:flex;align-items:center;justify-content:center;will-change:transform,opacity}
 .plate button{display:flex;flex-direction:column;width:100%;max-width:960px;padding:0;border:0;background:var(--navy);cursor:pointer;text-align:left;box-shadow:0 24px 60px #0a102959;color:#fff}
 .plate img{width:100%;display:block;aspect-ratio:16/9;object-fit:cover}
 .plate .cap{padding:14px 20px;display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:12px;letter-spacing:.16em;text-transform:uppercase}
@@ -59,6 +61,7 @@ h1 span{color:#fff}
 .dots{position:absolute;left:0;right:0;bottom:12px;display:flex;justify-content:center;gap:6px}
 .dots span{height:6px;border-radius:3px;background:#1a2a6c55;width:10px;transition:width .25s,background .25s}
 .dots span.on{width:32px;background:var(--navy)}
+.note{color:#8a5b00;opacity:1;text-transform:none;letter-spacing:.04em;font-size:12px}
 .hint{margin:14px 0 0;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;opacity:.7}
 #videos{padding:48px 48px 40px}
 #videos h2{font-size:clamp(34px,5vw,56px);margin-bottom:20px}
@@ -88,64 +91,123 @@ footer img{height:30px}
   .plate .cap{padding:10px 12px;font-size:10px}
   .arr{flex-basis:40px;height:40px}
 }
+
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{overflow-x:hidden;-webkit-tap-highlight-color:transparent}
+.logos img{max-width:100%}
+.lang{display:inline-flex;border:2px solid #ffffff66;border-radius:999px;overflow:hidden;flex:0 0 auto}
+.lang button{background:transparent;color:#fff;border:0;font:700 12px 'Poppins',sans-serif;letter-spacing:.14em;padding:0 14px;min-height:40px;min-width:48px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--yellow);color:var(--navy)}
+.hright{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+.rot{display:none;text-align:center;padding:0 16px 10px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--yellow)}
+@media (max-width:900px){
+  header{padding:14px 24px;gap:10px 16px}
+  .hero-in{padding:40px 24px 48px}
+  .stats{padding:20px 24px;gap:16px 24px;display:grid;grid-template-columns:repeat(2,1fr)}
+  .stats b{font-size:44px}
+  #resumen,#videos,#contacto{padding-left:24px;padding-right:24px}
+  footer{padding-left:24px;padding-right:24px}
+}
+@media (max-width:720px){
+  header{padding:12px max(16px,env(safe-area-inset-left)) 12px max(16px,env(safe-area-inset-right));flex-wrap:wrap}
+  .logos{gap:12px}
+  .logos img{height:30px}
+  .logos img[alt=Hangcha]{height:22px!important}
+  .hright{width:100%;justify-content:space-between;gap:8px}
+  nav{gap:0 18px;font-size:11px;letter-spacing:.12em}
+  nav a{padding:10px 0}
+  .hero{min-height:0;background-image:linear-gradient(180deg,#1a2a6cF5 0%,#1a2a6cE0 55%,#1a2a6c99 100%),url(fachada.jpg);background-position:62% center}
+  .hero-in{padding:28px max(16px,env(safe-area-inset-left)) 36px;gap:18px;max-width:none}
+  .chip{font-size:10px;letter-spacing:.14em;padding:6px 12px}
+  .lead{font-size:15px}
+  .btns{flex-direction:column;align-self:stretch}
+  .btn{justify-content:center;padding:16px 20px;width:100%}
+  .stats{grid-template-columns:1fr 1fr;padding:18px 16px;gap:14px 12px}
+  .stats div{flex-direction:column;gap:2px;align-items:flex-start}
+  .stats b{font-size:40px}
+  .stats span{font-size:11px;letter-spacing:.1em}
+  #resumen{padding:32px 16px 28px}
+  #videos{padding:32px 16px 28px}
+  #contacto{padding:32px 16px 36px;gap:22px}
+  #contacto .big{font-size:40px}
+  .tab{flex-basis:100%;padding:14px 16px;min-height:60px}
+  .tab b{font-size:22px}
+  .grid{gap:20px;grid-template-columns:1fr}
+  .cols{flex-basis:100%}
+  footer{padding:16px 16px calc(16px + env(safe-area-inset-bottom))}
+  #viewer .bar{padding:10px 14px;font-size:12px}
+  #viewer .body{padding:0 8px 8px;gap:6px}
+  .arr{flex-basis:36px;height:36px;font-size:18px}
+  .rot{display:block}
+}
+@media (max-width:720px) and (orientation:landscape){.rot{display:none}}
+@media (hover:none){.btn,.tab,.arr{-webkit-user-select:none;user-select:none}}
+#viewer{height:100vh;height:100dvh}
+#viewer .body img{touch-action:pan-x pan-y pinch-zoom}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 <div class="wrap">
 <header>
   <div class="logos"><img src="logo-pomiglio-blanco.png" alt="Grupo Pomiglio"><span class="sep"></span><img src="logo-hangcha-blanco.png" alt="Hangcha" style="height:32px"></div>
-  <nav><a href="#resumen">Presentación</a><a href="#videos">Videos</a><a href="#contacto" class="cta">Contacto</a></nav>
+  <div class="hright">
+    <nav><a href="#resumen" data-t="nav1">Presentación</a><a href="#videos" data-t="nav2">Videos</a><a href="#contacto" class="cta" data-t="nav3">Contacto</a></nav>
+    <div class="lang" role="group" aria-label="Idioma / Language"><button type="button" data-lang="es" aria-pressed="true">ES</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div>
+  </div>
 </header>
 
 <section class="hero">
   <div class="hero-in">
-    <span class="chip">Representante oficial Hangcha en Argentina</span>
-    <h1 class="an">La potencia <span>industrial</span></h1>
-    <div class="an sub">[que necesitás]</div>
-    <p class="lead">80 años moviendo la industria argentina, con planta propia en Argentina y Brasil.</p>
+    <span class="chip" data-t="chip">Representante oficial Hangcha en Argentina</span>
+    <h1 class="an"><span data-t="h1a">La potencia</span> <span data-t="h1b">industrial</span></h1>
+    <div class="an sub" data-t="sub">[que necesitás]</div>
+    <p class="lead" data-t="lead">80 años moviendo la industria argentina, con planta propia en Argentina y Brasil.</p>
     <div class="btns">
-      <button class="btn y" data-open="short">Ver presentación</button>
-      <a class="btn o" href="#videos">Ver casos de éxito</a>
+      <button class="btn y" data-open="short" data-t="b1">Ver presentación</button>
+      <a class="btn o" href="#videos" data-t="b2">Ver casos de éxito</a>
     </div>
   </div>
 </section>
 
 <section class="stats">
-  <div><b>1945</b><span>Desde</span></div>
-  <div><b>+3.000</b><span>Máquinas entregadas</span></div>
-  <div><b>+600</b><span>En rental</span></div>
-  <div><b>2</b><span>Países</span></div>
+  <div><b>1945</b><span data-t="s1">Desde</span></div>
+  <div><b>+3.000</b><span data-t="s2">Máquinas entregadas</span></div>
+  <div><b>+600</b><span data-t="s3">En rental</span></div>
+  <div><b>2</b><span data-t="s4">Países</span></div>
 </section>
 
 <section id="resumen">
-  <div class="sec-head"><h2 class="an">La <em>presentación</em></h2></div>
+  <div class="sec-head"><h2 class="an"><span data-t="h2a">La</span> <em data-t="h2b">presentación</em></h2></div>
   <div class="tabs">
-    <button class="tab" type="button" data-set="short"><b>Presentación resumida</b><span>6 placas · 2 minutos</span></button>
-    <button class="tab" type="button" data-set="full"><b>Presentación completa</b><span>15 placas · todo el detalle</span></button>
+    <button class="tab" type="button" data-set="short"><b data-t="t1a">Presentación resumida</b><span data-t="t1b">6 placas · 2 minutos</span></button>
+    <button class="tab" type="button" data-set="full"><b data-t="t2a">Presentación completa</b><span data-t="t2b">15 placas · todo el detalle</span></button>
   </div>
-  <p class="hint" id="hint">Scrolleá para recorrer las placas</p>
+  <p class="hint" id="hint" data-t="hint">Scrolleá para recorrer las placas</p>
+  <p class="hint note" id="note" hidden>The slides are still in Spanish. The English version is coming soon.</p>
   <div id="track"><div class="stage" id="stage"></div></div>
 </section>
 
 <section id="videos">
-  <h2 class="an">Casos de <span>éxito</span></h2>
+  <h2 class="an"><span data-t="v1a">Casos de</span> <span data-t="v1b">éxito</span></h2>
   <div class="grid" id="casos"></div>
-  <h2 class="an">Video <span>institucional</span></h2>
+  <h2 class="an"><span data-t="v2a">Video</span> <span data-t="v2b">institucional</span></h2>
   <div class="grid" id="inst"></div>
 </section>
 
 <section id="contacto">
-  <div><div class="an big">Activemos</div><p>Tu empresa con la potencia industrial que necesitás.</p><p style="font-size:12px;letter-spacing:.16em;text-transform:uppercase">www.grupopomiglio.com</p></div>
+  <div><div class="an big" data-t="c1">Activemos</div><p data-t="c2">Tu empresa con la potencia industrial que necesitás.</p><p style="font-size:12px;letter-spacing:.16em;text-transform:uppercase">www.grupopomiglio.com</p></div>
   <div class="cols">
-    <div><b>Argentina · Casa matriz</b>+54 9 3517 03-0468<br>Av. Gral. Manuel Savio 4960, Córdoba</div>
-    <div><b>Brasil · Filial</b>+55 19 99644 0255<br>Penteado, km 61, Hélvetia, Indaiatuba</div>
+    <div><b data-t="c3">Argentina · Casa matriz</b>+54 9 3517 03-0468<br>Av. Gral. Manuel Savio 4960, Córdoba</div>
+    <div><b data-t="c4">Brasil · Filial</b>+55 19 99644 0255<br>Penteado, km 61, Hélvetia, Indaiatuba</div>
   </div>
 </section>
 <footer><img src="logo-pomiglio-blanco.png" alt="Grupo Pomiglio"><span>Grupo Pomiglio · Hangcha</span></footer>
 </div>
 
 <div id="viewer" role="dialog" aria-label="Presentación de Grupo Pomiglio" aria-modal="true">
-  <div class="bar"><span id="counter"></span><button id="close" aria-label="Cerrar presentación">Cerrar</button></div>
+  <div class="bar"><span id="counter"></span><button id="close" data-t="close">Cerrar</button></div>
+  <div class="rot" data-t="rot">Girá el celular para ver la placa más grande</div>
   <div class="body">
     <button class="arr" id="prev" aria-label="Placa anterior">&#8592;</button>
     <img id="vimg" alt="Placa de la presentación">
@@ -156,33 +218,72 @@ footer img{height:30px}
 <script>
 (function(){
   var N=15, pad=function(n){return (n<10?'0':'')+n};
-  var all=[]; for(var i=1;i<=N;i++) all.push('placa-'+pad(i)+'.jpg');
-  var titles=['Portada','80 años · Quiénes somos','Línea de tiempo','Nuestra esencia','Cifras que respaldan','Estructura 360°','Respaldo Hangcha Group','Planta propia','Servicio técnico','Rental','Sectores','Expansión','Nuestro diferencial','Nuestros clientes','Activemos'];
-  var SETS={short:[1,4,5,6,9,13],full:all.map(function(_,i){return i})};
-  var SEGS={short:460,full:300}, TOP=96;
-  var cur='short', plates=[], dots=[];
+  var DEFAULT='es';
+  var EN_PLATES=[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14]; /* indices (0-14) con placa-XX-en.jpg disponible */
+  var T={
+    es:{doc:'Grupo Pomiglio — Presentación',nav1:'Presentación',nav2:'Videos',nav3:'Contacto',
+      chip:'Representante oficial Hangcha en Argentina',h1a:'La potencia',h1b:'industrial',sub:'[que necesitás]',
+      lead:'80 años moviendo la industria argentina, con planta propia en Argentina y Brasil.',
+      b1:'Ver presentación',b2:'Ver casos de éxito',s1:'Desde',s2:'Máquinas entregadas',s3:'En rental',s4:'Países',
+      h2a:'La',h2b:'presentación',t1a:'Presentación resumida',t1b:'6 placas · 2 minutos',t2a:'Presentación completa',t2b:'15 placas · todo el detalle',
+      hint:'Scrolleá para recorrer las placas',zoom:'Ampliar',v1a:'Casos de',v1b:'éxito',v2a:'Video',v2b:'institucional',
+      c1:'Activemos',c2:'Tu empresa con la potencia industrial que necesitás.',c3:'Argentina · Casa matriz',c4:'Brasil · Filial',
+      close:'Cerrar',rot:'Girá el celular para ver la placa más grande',prev:'Placa anterior',next:'Placa siguiente',
+      vES:'Versión en español',vEN:'Versión en inglés',
+      titles:['Portada','80 años · Quiénes somos','Línea de tiempo','Nuestra esencia','Cifras que respaldan','Estructura 360°','Respaldo Hangcha Group','Planta propia','Servicio técnico','Rental','Sectores que atendemos','Expansión','Nuestro diferencial','Nuestros clientes','Activemos']},
+    en:{doc:'Grupo Pomiglio — Presentation',nav1:'Presentation',nav2:'Videos',nav3:'Contact',
+      chip:'Official Hangcha dealer in Argentina',h1a:'Industrial',h1b:'power',sub:'[you need]',
+      lead:'80 years moving Argentine industry, with our own plants in Argentina and Brazil.',
+      b1:'View presentation',b2:'See success stories',s1:'Since',s2:'Machines delivered',s3:'In rental',s4:'Countries',
+      h2a:'The',h2b:'presentation',t1a:'Short presentation',t1b:'6 slides · 2 minutes',t2a:'Full presentation',t2b:'15 slides · every detail',
+      hint:'Scroll to move through the slides',zoom:'Enlarge',v1a:'Success',v1b:'stories',v2a:'Corporate',v2b:'video',
+      c1:"Let's get started",c2:'Your company, with the industrial power it needs.',c3:'Argentina · Headquarters',c4:'Brazil · Branch',
+      close:'Close',rot:'Rotate your phone for a larger view',prev:'Previous slide',next:'Next slide',
+      vES:'Spanish version',vEN:'English version',
+      titles:['Cover','80 years · Who we are','Timeline','Our essence','Figures that back us','360° structure','Hangcha Group backing','Own plant','Technical service','Rental','Sectors we serve','Expansion','Our differentiator','Our clients','Let’s get started']}
+  };
+  var lang=DEFAULT;
+  try{
+    var q=(location.search.match(/[?&]lang=(es|en)/)||[])[1];
+    var st=null; try{st=localStorage.getItem('pomiglio-lang')}catch(e){}
+    lang=q||(st==='es'||st==='en'?st:DEFAULT);
+  }catch(e){}
+  function tr(k){return T[lang][k]}
+  function src(k){return (lang==='en'&&EN_PLATES.indexOf(k)>-1)?'placa-'+pad(k+1)+'-en.jpg':'placa-'+pad(k+1)+'.jpg'}
+  var all=[]; for(var i=0;i<N;i++) all.push(i);
+  var SETS={short:[1,4,5,6,9,13],full:all.slice()};
+  var SEGS={short:460,full:300};
+  var cur='short', plates=[], dots=[], topPx=96;
   var stage=document.getElementById('stage'), track=document.getElementById('track'), tabs=document.querySelectorAll('.tab');
   function list(){return SETS[cur]}
+
+  function layout(){
+    var W=track.clientWidth||document.documentElement.clientWidth, H=window.innerHeight;
+    var pw=Math.min(960,W), ih=pw*9/16, ch=window.innerWidth<=720?38:46;
+    var sh=Math.round(ih+ch+44);
+    topPx=Math.max(10,Math.min(96,Math.round((H-sh)/2)));
+    stage.style.height=sh+'px'; stage.style.top=topPx+'px';
+    track.style.height=(SEGS[cur]*(list().length-1)+sh)+'px';
+  }
   function build(){
     stage.innerHTML=''; plates=[]; dots=[];
     var l=list(), n=l.length, z=function(x){return (x<10?'0':'')+x};
     l.forEach(function(k,j){
       var p=document.createElement('div'); p.className='plate';
-      p.innerHTML='<button type="button" aria-label="'+titles[k]+'"><img src="'+all[k]+'" alt="" loading="'+(j<2?'eager':'lazy')+'"><span class="cap"><span><i>'+z(j+1)+'/'+z(n)+'</i> &nbsp;'+titles[k]+'</span><i>Ampliar</i></span></button>';
+      p.innerHTML='<button type="button" aria-label="'+tr('titles')[k]+'"><img src="'+src(k)+'" alt="" loading="'+(j<2?'eager':'lazy')+'" decoding="async"><span class="cap"><span><i>'+z(j+1)+'/'+z(n)+'</i> &nbsp;'+tr('titles')[k]+'</span><i>'+tr('zoom')+'</i></span></button>';
       p.querySelector('button').addEventListener('click',function(){vopen(j)});
       stage.appendChild(p); plates.push(p);
     });
     var dw=document.createElement('div'); dw.className='dots'; dw.setAttribute('aria-hidden','true');
     l.forEach(function(){var s=document.createElement('span'); dw.appendChild(s); dots.push(s)});
     stage.appendChild(dw);
-    size();
+    layout();
   }
-  function size(){track.style.height=(SEGS[cur]*(list().length-1)+stage.offsetHeight)+'px'}
   var raf=0;
   function update(){
     raf=0;
     var last=list().length-1, SEG=SEGS[cur];
-    var raw=Math.max(0,Math.min(last,(TOP-track.getBoundingClientRect().top)/SEG));
+    var raw=Math.max(0,Math.min(last,(topPx-track.getBoundingClientRect().top)/SEG));
     var kk=Math.min(last-1,Math.floor(raw)), f=raw-kk;
     var g=Math.max(0,Math.min(1,(f-.6)/.4)); g=g*g*(3-2*g);
     var t=raw>=last?last:kk+g;
@@ -201,19 +302,50 @@ footer img{height:30px}
   }
   function on(){if(!raf)raf=requestAnimationFrame(update)}
   window.addEventListener('scroll',on,{passive:true});
-  window.addEventListener('resize',function(){size();on()});
+  var lw=window.innerWidth, lh=window.innerHeight, rt=0;
+  function onResize(){
+    clearTimeout(rt);
+    rt=setTimeout(function(){
+      var w=window.innerWidth,h=window.innerHeight;
+      if(w!==lw||Math.abs(h-lh)>140){lw=w;lh=h;layout();update()}
+    },120);
+  }
+  window.addEventListener('resize',onResize);
+  window.addEventListener('orientationchange',function(){setTimeout(function(){lw=0;onResize()},250)});
+
   function choose(set){
     cur=set;
-    for(var i=0;i<tabs.length;i++) tabs[i].className='tab'+(tabs[i].getAttribute('data-set')===set?' on':'');
-    build(); update();
+    for(var i=0;i<tabs.length;i++){var on_=tabs[i].getAttribute('data-set')===set; tabs[i].className='tab'+(on_?' on':''); tabs[i].setAttribute('aria-pressed',on_)}
+    build(); update(); noteUpd();
   }
+  function noteUpd(){var m=lang==='en'&&list().some(function(k){return EN_PLATES.indexOf(k)<0}); document.getElementById('note').hidden=!m}
   function toTop(){document.getElementById('resumen').scrollIntoView({behavior:'auto'}); update()}
   for(var i=0;i<tabs.length;i++) (function(t){t.addEventListener('click',function(){choose(t.getAttribute('data-set')); toTop()})})(tabs[i]);
   document.querySelectorAll('[data-open]').forEach(function(b){b.addEventListener('click',function(){choose(b.getAttribute('data-open')); toTop()})});
-  choose('short');
 
+  /* videos */
+  function vid(el,s,poster,title){
+    var d=document.createElement('div'); d.className='v';
+    d.innerHTML='<video controls preload="metadata" playsinline webkit-playsinline poster="'+poster+'" src="'+s+'"></video><div class="an">'+title+'</div>';
+    el.appendChild(d);
+  }
+  var casos=document.getElementById('casos'), inst=document.getElementById('inst');
+  vid(casos,'caso-iscot.mp4','caso-iscot.jpg','Iscot');
+  vid(casos,'caso-suramericana.mp4','caso-suramericana.jpg','Suramericana');
+  vid(casos,'caso-pellacani.mp4','caso-pellacani.jpg','Pellacani');
+  function buildInst(){
+    inst.querySelectorAll('video').forEach(function(x){x.pause()});
+    inst.innerHTML='';
+    var es=['institucional-es.mp4','institucional-es.jpg',tr('vES')], en=['institucional-en.mp4','institucional-en.jpg',tr('vEN')];
+    (lang==='en'?[en,es]:[es,en]).forEach(function(v){vid(inst,v[0],v[1],v[2])});
+  }
+  document.addEventListener('play',function(e){
+    document.querySelectorAll('video').forEach(function(x){if(x!==e.target)x.pause()});
+  },true);
+
+  /* viewer */
   var vw=document.getElementById('viewer'), vi=document.getElementById('vimg'), vpos=0;
-  function vshow(){vi.src=all[list()[vpos]]; document.getElementById('counter').textContent=(vpos+1)+' / '+list().length}
+  function vshow(){vi.src=src(list()[vpos]); vi.alt=tr('titles')[list()[vpos]]; document.getElementById('counter').textContent=(vpos+1)+' / '+list().length}
   function vopen(j){vpos=j; vshow(); vw.classList.add('open'); document.body.style.overflow='hidden'; document.getElementById('close').focus()}
   function vclose(){vw.classList.remove('open'); document.body.style.overflow=''}
   function vgo(s){var n=list().length; vpos=(vpos+s+n)%n; vshow()}
@@ -225,24 +357,30 @@ footer img{height:30px}
     if(e.key==='Escape')vclose(); else if(e.key==='ArrowRight')vgo(1); else if(e.key==='ArrowLeft')vgo(-1);
   });
   var tx=null;
-  vw.addEventListener('touchstart',function(e){tx=e.touches[0].clientX},{passive:true});
-  vw.addEventListener('touchend',function(e){if(tx===null)return; var dx=e.changedTouches[0].clientX-tx; if(Math.abs(dx)>50)vgo(dx<0?1:-1); tx=null});
+  vw.addEventListener('touchstart',function(e){tx=e.touches.length===1?e.touches[0].clientX:null},{passive:true});
+  vw.addEventListener('touchend',function(e){if(tx===null)return; var dx=e.changedTouches[0].clientX-tx; if(Math.abs(dx)>60)vgo(dx<0?1:-1); tx=null});
 
-  function v(el,src,poster,title){
-    var d=document.createElement('div'); d.className='v';
-    d.innerHTML='<video controls preload="metadata" playsinline poster="'+poster+'" src="'+src+'"></video><div class="an">'+title+'</div>';
-    el.appendChild(d);
+  /* idioma */
+  function applyLang(){
+    document.documentElement.lang=lang;
+    document.title=tr('doc');
+    document.querySelectorAll('[data-t]').forEach(function(el){var k=el.getAttribute('data-t'); if(T[lang][k]!=null) el.textContent=T[lang][k]});
+    document.querySelectorAll('.lang button').forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-lang')===lang)});
+    document.getElementById('prev').setAttribute('aria-label',tr('prev'));
+    document.getElementById('next').setAttribute('aria-label',tr('next'));
+    document.getElementById('viewer').setAttribute('aria-label',tr('doc'));
+    buildInst(); build(); update(); noteUpd();
+    if(vw.classList.contains('open')) vshow();
   }
-  var c=document.getElementById('casos'), n=document.getElementById('inst'), B='';
-  v(c,B+'caso-iscot.mp4',B+'caso-iscot.jpg','Iscot');
-  v(c,B+'caso-suramericana.mp4',B+'caso-suramericana.jpg','Suramericana');
-  v(c,B+'caso-pellacani.mp4',B+'caso-pellacani.jpg','Pellacani');
-  v(n,B+'institucional-es.mp4',B+'institucional-es.jpg','Español');
-  v(n,B+'institucional-en.mp4',B+'institucional-en.jpg','English');
-  document.addEventListener('play',function(e){
-    document.querySelectorAll('video').forEach(function(x){if(x!==e.target)x.pause()});
-  },true);
-
+  document.querySelectorAll('.lang button').forEach(function(b){b.addEventListener('click',function(){
+    var l=b.getAttribute('data-lang'); if(l===lang)return;
+    lang=l; try{localStorage.setItem('pomiglio-lang',l)}catch(e){}
+    applyLang();
+  })});
+  for(var i=0;i<tabs.length;i++) tabs[i].setAttribute('aria-pressed',tabs[i].getAttribute('data-set')===cur);
+  applyLang(); choose('short');
+  if(document.fonts&&document.fonts.ready) document.fonts.ready.then(function(){layout();update()});
+  window.addEventListener('load',function(){layout();update()});
 })();
 </script>
 </body>
